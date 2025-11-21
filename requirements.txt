@@ -1,0 +1,7 @@
+pytest>=8.4.2
+requests
+jsonschema
+selene>=2.0.0rc9
+allure-pytest>=2.15.0
+python-dotenv>=1.2.1
+selenium>=4.38.0
